@@ -41,10 +41,10 @@ While Apple's PSSO framework is often used for full device-level SSO, the primar
 
 Before configuring the server, refer to the companion macOS client repository [**`psso-client-swiftui`**](https://github.com/Muthu-Opensource-Solutions/psso-client-swiftui) to determine the best workflow for your organization based on your Identity Provider's capabilities:
 
-- 🔑 **[Setup Guidelines PSSO‐IdP‐Proxy Tool ( Password Synchronization Workflow )](https://github.com/Muthu-Opensource-Solutions/psso-idp-proxy-server-java/wiki/Setup-Guidelines-PSSO%E2%80%90IdP%E2%80%90Proxy-Tool-(-Password-Synchronization-Workflow-))**  
+- 🔑 **[Setup Guidelines PSSO‐IdP‐Proxy Tool ( Password Synchronization Workflow )](https://github.com/Muthu-Opensource-Solutions/psso-idp-proxy-server-java/wiki/Server-Setup-Guildelines-for-Authentication-Method-:-Password)**  
   *Use this guide if your Identity Provider supports the **Resource Owner Password Credentials Grant** (`grant_type: password` / ROPG). This workflow enables local account password synchronization, keychain unlocking with the same password, on-demand local account creation (`EnableCreateUserAtLogin`), and zero-touch Setup Assistant enrollment.*
 
-- 🌐 **[Setup Guidelines PSSO‐IdP‐Proxy Tool ( OpenID Connect ‐ OIDC Workflow )](https://github.com/Muthu-Opensource-Solutions/psso-idp-proxy-server-java/wiki/Setup-Guidelines-PSSO%E2%80%90IdP%E2%80%90Proxy-Tool-(-OpenID-Connect-%E2%80%90-OIDC-Workflow-))**  
+- 🌐 **[Setup Guidelines PSSO‐IdP‐Proxy Tool ( OpenID Connect ‐ OIDC Workflow )](https://github.com/Muthu-Opensource-Solutions/psso-idp-proxy-server-java/wiki/Server-Setup-Guildelines-for-Authentication-Method-:-OpenID)**  
   *Use this guide if your Identity Provider does **not** support ROPG (such as Google Workspace, Microsoft Entra ID, Okta, etc.) or if you want users to log in to macOS using interactive OIDC web authentication (supporting MFA, Passkeys/FIDO2, and Conditional Access) with Platform SSO 2.0 key service unlock.*
 
 ---
